@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(247, 226, 238);
+}
+.container {
+    width: 90%;
+    height: 500px;
+    background-color: rgb(67, 2, 2);
+    margin-top: 40px;
+    margin-left: 30px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.logo {
+    color: white;
+    font-weight: 600;
+    font-size: 22px;
+}
+
+.logo span {
+    font-weight: 700;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    margin-right: 20px;
+}
+
+.links a:hover {
+    color: #f5c16c;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;     
+    justify-content: space-between;
+    padding: 40px;
+}
+
+.Welcome {
+    width: 50%;
+    color: white;
+}
+
+.image {
+    width: 50%;
+    text-align: right;
+}
+
+.image img {
+    max-width: 100%;
+}
+
+.well{
+    color: rgb(224, 147, 6);
+}
+
+.best {
+    display: inline-block;
+    color: #f5a623;          
+    font-size: 22px;
+    font-weight: 300;
+    font-family: 'pacifico', cursive;
+    margin-bottom: 10px;
+}
+
+.Welcome h4 {
+    font-size: 36px;
+    color: white;
+    margin: 10px 0;
+    font-style: normal;
+}
+
+.Welcome h6 {
+    font-size: 15px;
+    color: #ddd;
+    max-width: 420px;
+    line-height: 1.6;
+}
+.order{
+    width: 90px;
+    height: 30px;
+    background: transparent;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-size: x-small;
+    transition: all 0.3s ease;
+    background-color: #f5a623;
+}
+
+.order:hover{
+    background-color: blue;
+    color: chartreuse;
+}
+.btn{
+    margin-top: 20px;
+}
+
+.Contact {
+    width: 90px;
+    height: 30px;
+    background: transparent;
+    color: white;
+    border-radius: 20px;
+    border: 2px solid white;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: x-small;
+    transition: all 0.3s ease;
+    margin-left: 8px;
+}
